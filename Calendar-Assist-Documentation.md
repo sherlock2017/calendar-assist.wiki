@@ -1,8 +1,10 @@
 # Calendar-Assist
 
-* The calendar assist is a spring boot, JPA, in-memory H2 DB based service that handles calendar meetings for employees.
-* It consists of 3 API which is listed in section 2.
-* Kindly follow the guidelines mentioned in section 3 to do project setup.
+* The calendar assist is a spring boot, JPA, in-memory H2 DB based service that handles calendar meetings for employees
+* It consists of 3 APIs - book-meeting, conflicts & available-slots
+* When the app starts, it automatically creates some employees, using data.sql script like below:
+
+`insert into employee (email_id, name) values ('rishabh.jain@gmail.com', 'Rishabh Jain');`
 
 ## API Documentation
 
