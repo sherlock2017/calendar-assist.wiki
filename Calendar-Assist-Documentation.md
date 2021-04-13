@@ -77,7 +77,3 @@
 3) calendarDate - 2018-02-05
 4) durationInMins - 30`
 
-## Project Setup
-
-Follow the below steps to setup and start the project
-* Clone this repository using - 
